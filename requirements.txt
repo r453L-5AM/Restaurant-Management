@@ -1,0 +1,2 @@
+stripe>=10.0 # optional; we also include a mock payment flow
+Pillow>=10.0 # if you want image uploads for menu items
